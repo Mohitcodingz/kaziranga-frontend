@@ -14,9 +14,9 @@ export default function HomePage() {
   return (
     <div className="home-page">
       {/* Hero Banner Section */}
-      <div className="relative h-[420px] sm:h-[480px] lg:h-[520px] w-full bg-[url('/assets/img/Rhino.jpg')] bg-cover bg-center">
+      <div className="relative h-[300px] sm:h-[360px] lg:h-[320px] w-full bg-[url('/assets/img/Rhino.jpg')] bg-cover bg-center">
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/60 to-slate-900/40 flex items-center justify-center text-center px-4">
-          <div className="max-w-4xl mx-auto space-y-4">
+          {/* <div className="max-w-4xl mx-auto space-y-4">
             <span className="inline-flex items-center gap-1.5 bg-safariGold/90 text-slate-950 text-xs sm:text-sm font-bold uppercase tracking-widest px-3.5 py-1 rounded-full shadow-lg">
               <Award className="w-4 h-4" /> UNESCO World Heritage Site
             </span>
@@ -40,7 +40,7 @@ export default function HomePage() {
                 Tour Packages
               </Link>
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
 
@@ -230,7 +230,7 @@ export default function HomePage() {
                 <p className="text-slate-600 text-sm sm:text-base leading-relaxed text-justify">
                   From sunrise elephant rides through golden grassland mists to exhilarating open Gypsy drives, Kaziranga provides unmatched encounters with majestic wildlife. Other popular regional activities include orchid watching at the National Orchid Park, tea tasting at Hathikuli organic tea estate, and cultural evenings with authentic Assamese folk dances.
                   <br />
-                  <h3 className='font-bold text-slate-900 color-green-600 py-3'>Elephant Safari:</h3> 
+                  <h3 className='font-bold text-slate-900 color-green-600 py-3'>Elephant Safari:</h3>
                   Experience the natural beauty of Kaziranga National Park with a guided elephant safari. Riding on an elephant allows visitors to explore selected grassland areas and observe wildlife from a different perspective. Early morning elephant safaris are arranged for exploring the park's tall elephant grasslands and spotting the famous one-horned rhinoceros.
                 </p>
 
@@ -269,7 +269,7 @@ export default function HomePage() {
                 </div>
 
                 <p className="text-slate-600 text-sm sm:text-base leading-relaxed text-justify">
-                   <h3 className='font-bold text-slate-900 color-green-600 py-3'>Jeep Safari:</h3>   Explore the wilderness of Kaziranga National Park through an exciting jeep safari. Accompanied by trained drivers and guides, visitors can travel through the park's grasslands, forests and wetlands while observing wildlife in its natural habitat. Jeep safaris offer opportunities to spot one-horned rhinoceroses, elephants, deer and various bird species.
+                  <h3 className='font-bold text-slate-900 color-green-600 py-3'>Jeep Safari:</h3>   Explore the wilderness of Kaziranga National Park through an exciting jeep safari. Accompanied by trained drivers and guides, visitors can travel through the park's grasslands, forests and wetlands while observing wildlife in its natural habitat. Jeep safaris offer opportunities to spot one-horned rhinoceroses, elephants, deer and various bird species.
                 </p>
               </div>
 

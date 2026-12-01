@@ -27,7 +27,7 @@ export const safariTimings = {
     { shift: "Morning Slot 2", time: "6:00 AM to 7:00 AM" }
   ]
 };
-
+  
 export const pricingInclusions = [
   "Registered 4x4 Gypsy & Authorized Forest Driver",
   "Mandatory Forest Department Safari Permit Charges",

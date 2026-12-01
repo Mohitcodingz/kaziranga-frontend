@@ -161,8 +161,7 @@ body {
 }
 
 .home-page > div:first-child {
-  min-height: clamp(28rem, 68vh, 42rem);
-  background-position: center 42%;
+  background-position: center 68%;
 }
 
 .home-page > div:first-child > div:first-child {
@@ -537,10 +536,6 @@ body {
 }
 
 @media (max-width: 640px) {
-  .home-page > div:first-child {
-    min-height: 34rem;
-  }
-
   .site-content .home-page h1 {
     font-size: clamp(2.65rem, 13vw, 4rem);
   }

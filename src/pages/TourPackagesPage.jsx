@@ -13,7 +13,7 @@ export default function TourPackagesPage() {
           <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
             Kaziranga & Assam Tour Packages
           </h1>
-          <p className="text-sm sm:text-base text-slate-600">
+          <p className="text-sm sm:text-base text-slate-600 ">
             Handcrafted holiday packages featuring luxury eco-resorts, jeep & elephant safaris, certified escort naturalists, and seamless airport transit.
           </p>
         </div>
